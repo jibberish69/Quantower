@@ -1,0 +1,26 @@
+{
+  "id": "chart_notes",
+  "name": "Quantower project",
+  "area": "Chart review",
+  "accent": "marine",
+  "privacy": "Use simulated display notes. Leave out balances, broker accounts, personal trades and proprietary strategy details.",
+  "review": "Verify the display in a simulator. This draft provides no trading recommendation.",
+  "tasks": [
+    {
+      "id": "vwap-log",
+      "title": "Document a VWAP display",
+      "description": "Capture display timing and missing test conditions.",
+      "label": "Simulated chart observations",
+      "example": "The VWAP line remained visible after noon on the test chart. The session time zone was not recorded. [PRIVATE]Test label[/PRIVATE]",
+      "instruction": "Write a display-only test log with reported time, observed behavior and missing chart settings. Avoid market predictions, strategy parameters, trade recommendations and code."
+    },
+    {
+      "id": "liquidity-labels",
+      "title": "Clarify liquidity labels",
+      "description": "Draft neutral descriptions for visual indicators.",
+      "label": "Example display labels",
+      "example": "In the simulator, older marks faded while the newest marks remained bright. The legend lacks a time label.",
+      "instruction": "Describe only the reported changes in the simulated display. Suggest plain-language legend wording and list uncertain meanings. Do not infer price direction, trading signals or strategy changes."
+    }
+  ]
+}
